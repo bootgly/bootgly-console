@@ -21,7 +21,7 @@ if (defined('CONSOLE_WORKING_BASE') === false) {
    define('CONSOLE_WORKING_DIR', CONSOLE_ROOT_DIR);
 }
 
-define('CONSOLE_VERSION', '1.7.0-rc.1');
+define('CONSOLE_VERSION', '1.7.0-rc.2');
 
 // ! Bootables ([0-9]) || (-[a-z]) || ([0-9]-[a-z])
 // -- nothing --
